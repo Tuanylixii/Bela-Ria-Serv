@@ -1104,7 +1104,7 @@ h2 {
   .quick-strip span:last-child {
     grid-column: 1 / -1;
     border-right: 0;
-    text-align: center;
+    text-align: left;
   }
 }
 
@@ -1185,20 +1185,53 @@ h2 {
     text-align: left;
   }
 
-  .quick-strip span:last-child {
-    text-align: center;
-  }
-
   .concept-section,
-  .menu-section,
   .experience-section,
-  .slideshow-section,
-  .reservation-section,
   .contact-section,
   .reviews-section,
   .instagram-section {
     padding-right: 18px;
     padding-left: 18px;
+  }
+
+  .menu-section,
+  .slideshow-section,
+  .reservation-section {
+    padding: 68px 28px 58px;
+  }
+
+  .menu-section::before,
+  .slideshow-section::before,
+  .reservation-section::before {
+    inset: 14px;
+    border-radius: 18px;
+  }
+
+  .menu-section::after,
+  .slideshow-section::after,
+  .reservation-section::after {
+    inset: 25px;
+    opacity: 0.42;
+  }
+
+  .menu-section .section-head,
+  .slideshow-copy,
+  .reservation-copy {
+    margin-bottom: 28px;
+  }
+
+  .feature-grid {
+    gap: 18px;
+  }
+
+  .feature-card,
+  .landscape-slider,
+  .booking-form {
+    border-radius: 16px;
+  }
+
+  .feature-card img {
+    min-height: 0;
   }
 
   .concept-side-card,
